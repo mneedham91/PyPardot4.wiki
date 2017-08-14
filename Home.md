@@ -1,6 +1,6 @@
 Welcome to the PyPardot4 wiki!
 
-Classes
+**Classes**
 
 * [Accounts](https://github.com/mneedham91/PyPardot4/wiki/Accounts)
 * [Campaigns](https://github.com/mneedham91/PyPardot4/wiki/Campaigns)
