@@ -1,23 +1,110 @@
 This page will document the testing process to ensure every method is working as intended
 
 ### Accounts
+* read
 ### Campaigns
+* create
+* query
+* read
+* update
 ### Custom Fields
+* create
+* delete
+* query
+* read
+* update
 ### Custom Redirects
+* query
+* read
 ### Dynamic Content
+* query
+* read
 ### Emails
+* read
+* send_to_email
+* send_to_id
+* send_to_lists
+* stats
 ### Email Clicks
+* query
 ### Email Templates
+* listOneToOne
+* read
 ### Forms
+* query
+* read
 ### Lifecycle Histories
+* query
+* read
 ### Lifecycle Stages
+* query
 ### Lists
+* create
+* delete
+* query
+* read
+* update
 ### List Memberships
+* create
+* delete
+* delete_by_id
+* query
+* read
+* read_by_id
+* update
+* update_by_id
 ### Opportunities
+* create_by_email
+* create_by_id
+* delete
+* query
+* read
+* update
+* undelete
 ### Prospects
+* assign_by_fid
+* assign_by_id
+* batchCreate
+* batchUpdate
+* batchUpsert
+* create
+* delete_by_fid
+* delete_by_id
+* query
+* read_by_fid
+* read_by_id
+* read_field_by_fid
+* read_field_by_id
+* unassign_by_fid
+* unassign_by_id
+* upsert_by_email
+* upsert_by_fid
+* upsert_by_id
+* update_by_fid
+* update_by_id
+* update_field_by_fid
+* update_field_by_id
 ### Prospect Accounts
+* assign
+* create
+* describe
+* query
+* read
+* update
 ### Tags
+* query
+* read
 ### TagsObjects
+* query
+* read
 ### Users
+* query
+* read_by_email
+* read_by_id
 ### Visitors
+* assign
+* query
+* read
 ### Visitor Activities
+* query
+* read
