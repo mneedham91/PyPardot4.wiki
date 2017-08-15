@@ -13,7 +13,7 @@ Welcome to the PyPardot4 wiki!
 * [Forms](https://github.com/mneedham91/PyPardot4/wiki/Forms)
 * [Lifecycle Histories](https://github.com/mneedham91/PyPardot4/wiki/Lifecycle-Histories)
 * [Lifecycle Stages](https://github.com/mneedham91/PyPardot4/wiki/Lifecycle-Stages)
-* Lists
+* [Lists](https://github.com/mneedham91/PyPardot4/wiki/Lists)
 * List Memberships
 * Opportunities
 * Prospects
