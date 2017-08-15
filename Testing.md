@@ -1,7 +1,7 @@
 This page will document the testing process to ensure every method is working as intended
 
 ### Accounts
-* read
+* ~~read~~ successful test mneedham91 8/15/17
 ### Campaigns
 * create
 * query
