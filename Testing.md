@@ -67,7 +67,7 @@ This page will document the testing process to ensure every method is working as
 * batchCreate
 * batchUpdate
 * batchUpsert
-* create
+* ~~create~~ successful test mneedham91 8/15/17
 * delete_by_fid
 * delete_by_id
 * query
