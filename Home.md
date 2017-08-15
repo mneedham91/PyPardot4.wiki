@@ -16,7 +16,7 @@ Welcome to the PyPardot4 wiki!
 * [Lists](https://github.com/mneedham91/PyPardot4/wiki/Lists)
 * [List Memberships](https://github.com/mneedham91/PyPardot4/wiki/List-Memberships)
 * [Opportunities](https://github.com/mneedham91/PyPardot4/wiki/Opportunities)
-* Prospects
+* [Prospects](https://github.com/mneedham91/PyPardot4/wiki/Prospects)
 * Prospect Accounts
 * Tags
 * TagObjects
