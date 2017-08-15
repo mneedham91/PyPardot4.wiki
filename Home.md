@@ -20,6 +20,6 @@ Welcome to the PyPardot4 wiki!
 * [Prospect Accounts](https://github.com/mneedham91/PyPardot4/wiki/Prospect-Accounts)
 * [Tags](https://github.com/mneedham91/PyPardot4/wiki/Tags)
 * [TagsObjects](https://github.com/mneedham91/PyPardot4/wiki/TagObjects)
-* Users
+* [Users](https://github.com/mneedham91/PyPardot4/wiki/Users)
 * Visitors
 * Visitor Activities
