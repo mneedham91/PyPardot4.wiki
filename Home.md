@@ -21,5 +21,5 @@ Welcome to the PyPardot4 wiki!
 * [Tags](https://github.com/mneedham91/PyPardot4/wiki/Tags)
 * [TagsObjects](https://github.com/mneedham91/PyPardot4/wiki/TagObjects)
 * [Users](https://github.com/mneedham91/PyPardot4/wiki/Users)
-* Visitors
+* [Visitors](https://github.com/mneedham91/PyPardot4/wiki/Visitors)
 * Visitor Activities
