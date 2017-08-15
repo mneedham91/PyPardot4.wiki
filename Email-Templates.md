@@ -6,4 +6,4 @@ If you initialize with p = PardotAPI(), you access the Accounts class with p.ema
 
 _listOneToOne_ Returns a list of email templates which are enabled for use in one to one emails.
 
-_read_ Returns the data for the email template specified by <id>. <id> is the Pardot ID of the target email template.
+_read_ Returns the data for the email template specified by id, the Pardot ID of the target email template.
