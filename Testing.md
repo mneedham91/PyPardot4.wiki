@@ -3,10 +3,10 @@ This page will document the testing process to ensure every method is working as
 ### Accounts
 * ~~read~~ successful test mneedham91 8/15/17
 ### Campaigns
-* create
-* query
-* read
-* update
+* ~~create~~ successful test mneedham91 8/15/17 
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
+* ~~update~~ successful test mneedham91 8/15/17
 ### Custom Fields
 * create
 * delete
