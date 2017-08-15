@@ -11,8 +11,8 @@ Welcome to the PyPardot4 wiki!
 * [Email Clicks](https://github.com/mneedham91/PyPardot4/wiki/Email-Clicks)
 * [Email Templates](https://github.com/mneedham91/PyPardot4/wiki/Email-Templates)
 * [Forms](https://github.com/mneedham91/PyPardot4/wiki/Forms)
-* Lifecycle Histories
-* Lifecycle Stages
+* [Lifecycle Histories]https://github.com/mneedham91/PyPardot4/wiki/Lifecycle-Histories)
+* [Lifecycle Stages](https://github.com/mneedham91/PyPardot4/wiki/Lifecycle-Stages)
 * Lists
 * List Memberships
 * Opportunities
