@@ -12,7 +12,7 @@ This page will document the testing process to ensure every method is working as
 * ~~delete~~ successful test mneedham91 8/15/17
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
-* update 
+* update **TEST FAILED mneedham91 8/15/17**
 ### Custom Redirects
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
