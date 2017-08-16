@@ -29,7 +29,7 @@ This page will document the testing process to ensure every method is working as
 * ~~query~~ successful test mneedham91 8/15/17
 ### Email Templates
 * ~~listOneToOne~~ successful test mneedham91 8/15/17
-* read
+* read **TEST FAILED mneedham91 8/15/17**
 ### Forms
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
@@ -39,11 +39,11 @@ This page will document the testing process to ensure every method is working as
 ### Lifecycle Stages
 * ~~query~~ successful test mneedham91 8/15/17
 ### Lists
-* create
-* delete
-* query
-* read
-* update
+* create **TEST FAILED mneedham91 8/15/17**
+* ~~delete~~ successful test mneedham91 8/15/17
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
+* update **TEST FAILED mneedham91 8/15/17**
 ### List Memberships
 * create
 * delete
