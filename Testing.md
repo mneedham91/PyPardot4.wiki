@@ -14,11 +14,11 @@ This page will document the testing process to ensure every method is working as
 * ~~read~~ successful test mneedham91 8/15/17
 * update 
 ### Custom Redirects
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Dynamic Content
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Emails
 * read
 * send_to_email
