@@ -45,14 +45,14 @@ This page will document the testing process to ensure every method is working as
 * ~~read~~ successful test mneedham91 8/15/17
 * update **TEST FAILED mneedham91 8/15/17**
 ### List Memberships
-* create
-* delete
-* delete_by_id
-* query
-* read
-* read_by_id
-* update
-* update_by_id
+* create **TEST FAILED mneedham91 8/15/17**
+* ~~delete~~ successful test mneedham91 8/15/17
+* ~~delete_by_id~~ successful test mneedham91 8/15/17
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
+* ~~read_by_id~~ successful test mneedham91 8/15/17
+* ~~update~~ successful test mneedham91 8/15/17
+* ~~update_by_id~~ successful test mneedham91 8/15/17
 ### Opportunities
 * create_by_email
 * create_by_id
