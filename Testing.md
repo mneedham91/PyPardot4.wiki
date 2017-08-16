@@ -92,19 +92,19 @@ This page will document the testing process to ensure every method is working as
 * read
 * update
 ### Tags
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### TagsObjects
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Users
-* query
-* read_by_email
-* read_by_id
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read_by_email~~ successful test mneedham91 8/15/17
+* ~~read_by_id~~ successful test mneedham91 8/15/17
 ### Visitors
-* assign
-* query
-* read
+* assign **TEST FAILED mneedham91 8/15/17**
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Visitor Activities
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
