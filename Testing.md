@@ -20,11 +20,11 @@ This page will document the testing process to ensure every method is working as
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
 ### Emails
-* read
+* ~~read~~ successful test mneedham91 8/15/17
 * send_to_email
 * send_to_id
 * send_to_lists
-* stats
+* ~~stats~~ successful test mneedham91 8/15/17
 ### Email Clicks
 * ~~query~~ successful test mneedham91 8/15/17
 ### Email Templates
