@@ -31,13 +31,13 @@ This page will document the testing process to ensure every method is working as
 * ~~listOneToOne~~ successful test mneedham91 8/15/17
 * read
 ### Forms
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Lifecycle Histories
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 ### Lifecycle Stages
-* query
+* ~~query~~ successful test mneedham91 8/15/17
 ### Lists
 * create
 * delete
