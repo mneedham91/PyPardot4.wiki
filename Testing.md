@@ -26,9 +26,9 @@ This page will document the testing process to ensure every method is working as
 * send_to_lists
 * stats
 ### Email Clicks
-* query
+* ~~query~~ successful test mneedham91 8/15/17
 ### Email Templates
-* listOneToOne
+* ~~listOneToOne~~ successful test mneedham91 8/15/17
 * read
 ### Forms
 * query
