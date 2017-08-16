@@ -57,8 +57,8 @@ This page will document the testing process to ensure every method is working as
 * create_by_email
 * create_by_id
 * delete
-* query
-* read
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 * update
 * undelete
 ### Prospects
