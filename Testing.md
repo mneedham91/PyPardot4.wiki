@@ -86,10 +86,10 @@ This page will document the testing process to ensure every method is working as
 * update_field_by_id
 ### Prospect Accounts
 * assign
-* create
-* describe
-* query
-* read
+* create **TEST FAILED mneedham91 8/15/17**
+* ~~describe~~ successful test mneedham91 8/15/17
+* ~~query~~ successful test mneedham91 8/15/17
+* ~~read~~ successful test mneedham91 8/15/17
 * update
 ### Tags
 * ~~query~~ successful test mneedham91 8/15/17
