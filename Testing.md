@@ -70,7 +70,7 @@ This page will document the testing process to ensure every method is working as
 * ~~create~~ successful test mneedham91 8/15/17
 * delete_by_fid
 * delete_by_id
-* query
+* ~~query~~ successful test mneedham91 8/17/17
 * read_by_fid
 * read_by_id
 * read_field_by_fid
