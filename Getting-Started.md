@@ -1,0 +1,1 @@
+This page will contain a getting started guide. For now check out the [README file](https://github.com/mneedham91/PyPardot4/blob/master/README.md)
