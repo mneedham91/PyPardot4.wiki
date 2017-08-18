@@ -21,9 +21,9 @@ This page will document the testing process to ensure every method is working as
 * ~~read~~ successful test mneedham91 8/15/17
 ### Emails
 * ~~read~~ successful test mneedham91 8/15/17
-* send_to_email
-* send_to_id
-* send_to_lists
+* send_to_email **TEST FAILED mneedham91 8/17/17**
+* send_to_id **TEST FAILED mneedham91 8/17/17**
+* send_to_lists **TEST FAILED mneedham91 8/17/17**
 * ~~stats~~ successful test mneedham91 8/15/17
 ### Email Clicks
 * ~~query~~ successful test mneedham91 8/15/17
