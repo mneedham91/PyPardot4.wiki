@@ -73,10 +73,10 @@ This page will document the testing process to ensure every method is working as
 * ~~query~~ successful test mneedham91 8/17/17
 * read_by_fid **Doesn't exist**
 * ~~read_by_id~~ successful test mneedham91 8/17/17
-* read_field_by_fid **FAILS because read_by_fid doesn't exist
+* read_field_by_fid **FAILS because read_by_fid doesn't exist**
 * ~~read_field_by_id~~ successful test mneedham91 8/27/17
-* unassign_by_fid
-* unassign_by_id
+* ~~unassign_by_fid~~ successful test mneedham91 8/27/17
+* ~~unassign_by_id~~ successful test mneedham91 8/27/17
 * upsert_by_email
 * upsert_by_fid
 * upsert_by_id
