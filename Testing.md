@@ -83,7 +83,7 @@ This page will document the testing process to ensure every method is working as
 * update_by_fid
 * update_by_id
 * update_field_by_fid
-* update_field_by_id
+* ~~update_field_by_id~~ successful test mneedham91 8/27/17
 ### Prospect Accounts
 * assign
 * create **TEST FAILED mneedham91 8/15/17**
