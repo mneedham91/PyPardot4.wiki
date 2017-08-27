@@ -62,8 +62,8 @@ This page will document the testing process to ensure every method is working as
 * update **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
 * undelete **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
 ### Prospects
-* assign_by_fid
-* assign_by_id
+* ~~assign_by_fid~~ successful test mneedham91 8/27/17
+* ~~assign_by_id~~ successful test mneedham91 8/27/17
 * batchCreate
 * batchUpdate
 * batchUpsert
