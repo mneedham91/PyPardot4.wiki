@@ -54,13 +54,13 @@ This page will document the testing process to ensure every method is working as
 * ~~update~~ successful test mneedham91 8/15/17
 * ~~update_by_id~~ successful test mneedham91 8/15/17
 ### Opportunities
-* create_by_email
-* create_by_id
-* delete
+* create_by_email **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
+* create_by_id **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17 
+* delete **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
-* update
-* undelete
+* update **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
+* undelete **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 8/27/17
 ### Prospects
 * assign_by_fid
 * assign_by_id
