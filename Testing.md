@@ -85,12 +85,12 @@ This page will document the testing process to ensure every method is working as
 * update_field_by_fid **FAIL mneedham91 8/27/17**
 * ~~update_field_by_id~~ successful test mneedham91 8/27/17
 ### Prospect Accounts
-* assign
+* assign **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 9/17/17**
 * create **TEST FAILED mneedham91 8/15/17**
 * ~~describe~~ successful test mneedham91 8/15/17
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
-* update
+* update **UNCLEAR [due to Salesforce connector](http://developer.pardot.com/kb/error-codes-messages/#error-code-37) mneedham91 9/17/17**
 ### Tags
 * ~~query~~ successful test mneedham91 8/15/17
 * ~~read~~ successful test mneedham91 8/15/17
