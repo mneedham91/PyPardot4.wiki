@@ -4,7 +4,7 @@ If you initialize with p = PardotAPI(), you access the Accounts class with p.vis
 
 ## Methods
 
-* assign Assigns or reassigns the visitor specified by id to a specified prospect. One (and only one) of the following parameters must be provided to identify the target prospect: prospect_email or prospect_id. Returns an updated version of the visitor.
+* assign Assigns or reassigns the visitor specified by <id> to a prospect specified by <prospect_id>. Returns an updated version of the visitor.
 
 * query Returns the visitors matching the specified criteria parameters.
 
