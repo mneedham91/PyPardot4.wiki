@@ -1,6 +1,6 @@
 The Emails class queries and uses Pardot emails. 
 
-If you initialize with p = PardotAPI(), you access the Accounts class with p.emails
+If you initialize with p = PardotAPI(), you access the Emails class with p.emails
 
 ## Methods
 
