@@ -80,7 +80,7 @@ This page will document the testing process to ensure every method is working as
 * upsert_by_email
 * upsert_by_fid
 * upsert_by_id
-* update_by_fid
+* ~~update_by_fid~~ successful test mneedham91 2/8/18
 * update_by_id
 * update_field_by_fid **FAIL mneedham91 8/27/17**
 * ~~update_field_by_id~~ successful test mneedham91 8/27/17
