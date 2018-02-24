@@ -71,7 +71,7 @@ This page will document the testing process to ensure every method is working as
 * delete_by_fid
 * delete_by_id
 * ~~query~~ successful test mneedham91 8/17/17
-* read_by_fid **Doesn't exist**
+* ~~read_by_fid~~ successful test mneedham91 2/24/18
 * ~~read_by_id~~ successful test mneedham91 8/17/17
 * read_field_by_fid **FAILS because read_by_fid doesn't exist**
 * ~~read_field_by_id~~ successful test mneedham91 8/27/17
