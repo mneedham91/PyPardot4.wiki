@@ -26,6 +26,8 @@ If you initialize with p = PardotAPI(), you access the Accounts class with p.pro
 
 * read_by_id Returns data for the prospect specified by id, including campaign assignment, profile criteria matching statuses, associated visitor activities, email list subscriptions, and custom field data. id is the Pardot ID of the target prospect.
 
+* read_by_fid Returns data for the prospect specified by fid. fid must be a valid CRM FID. This data includes campaign assignment, profile criteria matching statuses, associated visitor activities, email list subscriptions, and custom field data. id is the Pardot ID of the target prospect.
+
 * read_field_by_fid Returns the value of the provided field specified by field_name for the prospect specified by fid.
 
 * read_field_by_id Returns the value of the provided field specified by field_name for the prospect specified by id.
